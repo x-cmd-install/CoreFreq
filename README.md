@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,254 · **Forks**: 151 · **Open issues**: 397 · **Contributors**: 18
+- **Stars**: 2,257 · **Forks**: 151 · **Open issues**: 397 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-02 | 2 | 0 | 0 | 0 | 0 | 11 |
-| 90d | 2026-09-02 | 2 | 0 | 1 | 0 | 1 | 12 |
-| last180d | 2026-06-04 | 5 | 0 | 1 | 1 | 1 | 70 |
-| 360d | 2025-12-06 | 7 | 2 | 1 | 10 | 2 | 196 |
-| last720d | 2024-12-11 | 16 | 4 | 1 | 38 | 2 | 356 |
+| 30d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-03 | 2 | 0 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-03 | 2 | 0 | 1 | 0 | 1 | 12 |
+| last180d | 2026-06-05 | 5 | 0 | 1 | 1 | 1 | 70 |
+| 360d | 2025-12-07 | 7 | 2 | 1 | 10 | 2 | 196 |
+| last720d | 2024-12-12 | 16 | 4 | 1 | 38 | 2 | 354 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for CoreFreq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:18:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:55:51Z._
