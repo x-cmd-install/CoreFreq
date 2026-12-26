@@ -14,12 +14,12 @@ x install CoreFreq
 
 ## Code insight
 
-Total: **234,488** lines of code across **104** files in the top 5 languages.
+Total: **234,537** lines of code across **104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 145,111 | 4,016 | 16,466 | 32 |
-| CHeader | 87,570 | 2,333 | 8,320 | 69 |
+| CHeader | 87,619 | 2,333 | 8,320 | 69 |
 | Svg | 1,328 | 1 | 1 | 1 |
 | Makefile | 422 | 3 | 44 | 1 |
 | Sh | 26 | 8 | 0 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.1.7` (2026-11-22)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 396 · **Open issues**: 2 · **Commits**: 2835
+- **Releases**: 37 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 396 · **Open issues**: 2 · **Commits**: 2837
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-26 | 1 | 0 | 0 | 1 | 0 | 3 |
-| 90d | 2026-09-26 | 2 | 0 | 1 | 1 | 0 | 11 |
-| last180d | 2026-06-28 | 4 | 0 | 1 | 1 | 1 | 50 |
-| 360d | 2025-12-30 | 7 | 2 | 1 | 11 | 2 | 196 |
-| last720d | 2025-01-04 | 14 | 4 | 1 | 38 | 2 | 350 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-27 | 2 | 0 | 1 | 1 | 0 | 13 |
+| last180d | 2026-06-29 | 4 | 0 | 1 | 1 | 1 | 52 |
+| 360d | 2025-12-31 | 7 | 2 | 1 | 11 | 2 | 198 |
+| last720d | 2025-01-05 | 14 | 4 | 1 | 38 | 2 | 352 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for CoreFreq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:42:44Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:24:57Z._
