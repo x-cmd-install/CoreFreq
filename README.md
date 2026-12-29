@@ -24,16 +24,6 @@ Total: **234,537** lines of code across **104** files in the top 5 languages.
 | Makefile | 422 | 3 | 44 | 1 |
 | Sh | 26 | 8 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.1 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/cyring/CoreFreq>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-29 | 1 | 0 | 0 | 1 | 0 | 5 |
-| 90d | 2026-09-29 | 2 | 0 | 0 | 1 | 0 | 13 |
-| last180d | 2026-07-01 | 4 | 0 | 1 | 1 | 1 | 44 |
-| 360d | 2026-01-02 | 7 | 2 | 1 | 11 | 2 | 196 |
-| last720d | 2025-01-07 | 14 | 4 | 1 | 38 | 2 | 352 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-30 | 1 | 0 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-30 | 2 | 0 | 0 | 1 | 0 | 13 |
+| last180d | 2026-07-02 | 4 | 0 | 1 | 1 | 1 | 44 |
+| 360d | 2026-01-03 | 7 | 2 | 1 | 11 | 2 | 196 |
+| last720d | 2025-01-08 | 14 | 4 | 1 | 38 | 2 | 352 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for CoreFreq lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:53Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:33:24Z._
